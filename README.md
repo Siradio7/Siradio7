@@ -6,7 +6,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Mamadou%20Siradiou%20Diallo&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 
 ### Computer Science Student @ Université Côte d’Azur  
-### Future Master — Software Systems & Distributed Computing
+### Master 1 — Software Systems & Distributed Computing
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=750&lines=Machine+Learning+Explorer;DevOps+%26+Cloud+Learner;Distributed+Systems+Enthusiast;Full+Stack+Developer"/>
 
@@ -21,9 +21,7 @@
 
 ## 👨‍💻 About Me
 
-Computer Science student in **Licence 3 at Université Côte d’Azur**, focused on building scalable, reliable and well-structured software systems.
-
-Next step: **Master in Software Systems & Distributed Computing**, with a strong focus on distributed architectures, backend engineering and cloud systems.
+Computer Science student in **Master 1 Software Systems & Distributed Computing at Université Côte d’Azur**, focused on building scalable, reliable and well-structured software systems.
 
 I enjoy turning ideas into real systems, and improving how software is designed, deployed and maintained.
 
@@ -128,18 +126,8 @@ Managed initiatives and coordinated student activities.
 
 ---
 
-## 💭 Philosophy
-
-> “Good software is not just written — it is engineered.”
-
-Focus on clarity, scalability, and continuous improvement.
-
----
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=120&section=footer"/>
-
-### Thanks for visiting 🚀
 
 </div>
